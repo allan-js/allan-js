@@ -4,7 +4,7 @@ Growing up, right as a toddler, as I was told, I have always been fascinated by 
 
 ## 🔭 I’m currently working on:
 
-1. 1. ISM: The business operating system for your business. ISM works efficiently for any type of business, whether big or small, and can work completely offline so you don't have to struggle with an internet connection. You can use ISM to make, track and manage sales (as a point of sale), record expenses and taxes, and see the progress of your business. It has features for invoicing, receipting, tracking and recovering credits and also has a complete suite to reach your customers (customer relationship management - CRM).
+1. 1. ISM: The business operating system for your business. ISM works efficiently for any type of business, whether big or small, and can work completely offline, perfect for African business environments. You can use ISM to make, track and manage sales (as a point of sale), record expenses and taxes, and see the progress of your business. It has features for invoicing, receipting, tracking and recovering credits and also has a complete suite to reach your customers (customer relationship management - CRM).
    
 2. **GEPA Systems 🌱:** A compact, modular and scalable Irrigation Automation Computer (called WEM-C). It is easy to use and affordable for a small farmer in Africa or any third-world Country. It enables him/her to automate his/her irrigation with as much precision as a large-scale farmer in Europe would.
    [www.gepa.gu.ac.ug](https://gepa.gu.ac.ug/)
